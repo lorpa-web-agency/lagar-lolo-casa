@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/lagar-lolo-casa/static/css/main.a0d81c95.css",
+    "main.js": "/lagar-lolo-casa/static/js/main.bfc4d133.js",
+    "index.html": "/lagar-lolo-casa/index.html",
+    "main.a0d81c95.css.map": "/lagar-lolo-casa/static/css/main.a0d81c95.css.map",
+    "main.bfc4d133.js.map": "/lagar-lolo-casa/static/js/main.bfc4d133.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0d81c95.css",
+    "static/js/main.bfc4d133.js"
+  ]
+}
